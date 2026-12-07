@@ -25,7 +25,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="nTv9kn3z-3XwwZ7pE0GB-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;rotation=-90;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 52px;&quot;&gt;Slice Assignment&lt;/font&gt;" vertex="1">
-          <mxGeometry height="200" width="280" x="-450" y="-234.56" as="geometry" />
+          <mxGeometry height="200" width="280" x="-500" y="-234.56" as="geometry" />
         </mxCell>
         <mxCell id="K2MC8GmakLGbk5BSD4Oy-3" edge="1" parent="1" source="nTv9kn3z-3XwwZ7pE0GB-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="mB5tAsFHfFNpoBcg3Qru-19" value="">
           <mxGeometry relative="1" x="-0.0079" as="geometry">
