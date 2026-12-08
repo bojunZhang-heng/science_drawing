@@ -40,7 +40,7 @@
         <mxCell id="mQayUTUvcgCTU3nWjxBk-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;points=[[0,0,1,0,0],[0.25,0,1,0,0],[0.5,0,1,0,0],[0.75,0,1,0,0],[1,0,1,0,0],[0,0.25,1,0,0],[0,0.5,1,0,0],[0,0.75,1,0,0],[1,0.25,1,0,0],[1,0.5,1,0,0],[1,0.75,1,0,0],[0,1,1,0,0],[0.25,1,1,0,0],[0.5,1,1,0,0],[0.75,1,1,0,0],[1,1,1,0,0],[0.461538,0.6,0,0,0]];rotation=-90;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;&lt;i style=&quot;&quot;&gt;Value &lt;b style=&quot;&quot;&gt;V&lt;/b&gt;&lt;/i&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;`(N \times d)`&lt;/font&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="100" width="140" x="-365.01" y="-400" as="geometry" />
         </mxCell>
-        <mxCell id="mQayUTUvcgCTU3nWjxBk-7" edge="1" parent="1" source="mQayUTUvcgCTU3nWjxBk-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="mQayUTUvcgCTU3nWjxBk-5" value="">
+        <mxCell id="mQayUTUvcgCTU3nWjxBk-7" edge="1" parent="1" source="mQayUTUvcgCTU3nWjxBk-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeWidth=3;" target="mQayUTUvcgCTU3nWjxBk-5" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.5013" as="geometry">
             <Array as="points">
               <mxPoint x="-440" y="-55" />
