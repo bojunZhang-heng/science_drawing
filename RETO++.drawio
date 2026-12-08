@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="ehlkHzeGyl9fCXsoLKmI">
-    <mxGraphModel dx="3692" dy="2179" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="1" shadow="0">
+    <mxGraphModel dx="4319" dy="2519" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -44,12 +44,6 @@
             <mxPoint x="-160" y="-320" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="DbdOCOVac9lUQ5kLXrsP-11" edge="1" parent="1" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-620" y="110" as="sourcePoint" />
-            <mxPoint x="-620" y="410" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="DbdOCOVac9lUQ5kLXrsP-12" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="DbdOCOVac9lUQ5kLXrsP-7" value="">
           <mxGeometry height="50" relative="1" width="50" x="0.0773" as="geometry">
             <Array as="points">
@@ -74,7 +68,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="DbdOCOVac9lUQ5kLXrsP-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;rotation=-90;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;Dynamic Clustering&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;i&gt;C&lt;/i&gt;&lt;/b&gt;(`N \rightarrow K_c`)&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="140" width="290" x="-100" y="215" as="geometry" />
+          <mxGeometry height="140" width="290" x="-75" y="215" as="geometry" />
         </mxCell>
         <mxCell id="DbdOCOVac9lUQ5kLXrsP-121" edge="1" parent="1" source="DbdOCOVac9lUQ5kLXrsP-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="DbdOCOVac9lUQ5kLXrsP-20" value="">
           <mxGeometry relative="1" as="geometry">
@@ -165,16 +159,10 @@
           <mxGeometry height="30" width="60" x="55" y="-140" as="geometry" />
         </mxCell>
         <mxCell id="DbdOCOVac9lUQ5kLXrsP-111" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;i style=&quot;&quot;&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;Rope&lt;/font&gt;&lt;/i&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="160" y="250" as="geometry" />
-        </mxCell>
-        <mxCell id="DbdOCOVac9lUQ5kLXrsP-126" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="DbdOCOVac9lUQ5kLXrsP-108" value="">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="290" y="285.47" as="sourcePoint" />
-            <mxPoint x="360" y="285.57" as="targetPoint" />
-          </mxGeometry>
+          <mxGeometry height="30" width="60" x="190" y="250" as="geometry" />
         </mxCell>
         <mxCell id="DbdOCOVac9lUQ5kLXrsP-108" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;points=[[0,0,1,0,0],[0.25,0,1,0,0],[0.5,0,1,0,0],[0.75,0,1,0,0],[1,0,1,0,0],[0,0.25,1,0,0],[0,0.5,1,0,0],[0,0.75,1,0,0],[1,0.25,1,0,0],[1,0.5,1,0,0],[1,0.75,1,0,0],[0,1,1,0,0],[0.25,1,1,0,0],[0.5,1,1,0,0],[0.75,1,1,0,0],[1,1,1,0,0],[0.461538,0.6,0,0,0]];rotation=-90;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;&lt;i style=&quot;&quot;&gt;&lt;b style=&quot;&quot;&gt;Q&#39;&lt;/b&gt;&lt;/i&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;`(N \times d)`&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="150" x="225" y="235.87" as="geometry" />
+          <mxGeometry height="100" width="150" x="262" y="235.87" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
