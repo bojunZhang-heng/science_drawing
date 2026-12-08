@@ -100,7 +100,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="DbdOCOVac9lUQ5kLXrsP-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;glass=0;roundedPerimeter=1;rotation=-90;fillStyle=dashed;dashed=1;" value="&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;Cross Similarity Matrix&lt;br style=&quot;&quot;&gt;`(K_c \times N)`&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="120" width="230" x="610" y="-160" as="geometry" />
+          <mxGeometry height="130" width="240" x="595" y="-164.12" as="geometry" />
         </mxCell>
         <mxCell id="DbdOCOVac9lUQ5kLXrsP-23" edge="1" parent="1" source="DbdOCOVac9lUQ5kLXrsP-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;" target="DbdOCOVac9lUQ5kLXrsP-26" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -135,7 +135,7 @@
           <mxGeometry height="90" width="180" x="1505" y="-144.12" as="geometry" />
         </mxCell>
         <mxCell id="DbdOCOVac9lUQ5kLXrsP-33" parent="1" style="rounded=1;whiteSpace=wrap;html=1;glass=0;roundedPerimeter=1;rotation=-90;fillStyle=dashed;dashed=1;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;Cluster &lt;br&gt;Assignment &lt;b style=&quot;&quot;&gt;&lt;i style=&quot;&quot;&gt;C&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;" vertex="1">
-          <mxGeometry height="140" width="159.46" x="810.27" y="100.26999999999998" as="geometry" />
+          <mxGeometry height="140" width="180" x="800" y="90" as="geometry" />
         </mxCell>
         <mxCell id="DbdOCOVac9lUQ5kLXrsP-34" edge="1" parent="1" source="DbdOCOVac9lUQ5kLXrsP-22" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;exitX=0;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;dashed=1;" target="DbdOCOVac9lUQ5kLXrsP-33" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
