@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="lR2T9nw5GW3Dsr0SlNzb">
-    <mxGraphModel dx="4319" dy="2519" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="1" shadow="0">
+    <mxGraphModel dx="4709" dy="2730" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="1" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -23,27 +23,27 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="mQayUTUvcgCTU3nWjxBk-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;points=[[0,0,1,0,0],[0.25,0,1,0,0],[0.5,0,1,0,0],[0.75,0,1,0,0],[1,0,1,0,0],[0,0.25,1,0,0],[0,0.5,1,0,0],[0,0.75,1,0,0],[1,0.25,1,0,0],[1,0.5,1,0,0],[1,0.75,1,0,0],[0,1,1,0,0],[0.25,1,1,0,0],[0.5,1,1,0,0],[0.75,1,1,0,0],[1,1,1,0,0],[0.461538,0.6,0,0,0]];rotation=-90;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;&lt;i style=&quot;&quot;&gt;Query&lt;b style=&quot;&quot;&gt;&amp;nbsp;Q&lt;/b&gt;&lt;/i&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;`(N \times d)`&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="140" x="-350" y="220" as="geometry" />
+          <mxGeometry height="100" width="140" x="-360.01" y="170" as="geometry" />
         </mxCell>
-        <mxCell id="dKHWZD-iiqJGqfNtoK_C-18" edge="1" parent="1" source="mQayUTUvcgCTU3nWjxBk-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" value="">
-          <mxGeometry relative="1" x="-0.02" as="geometry">
+        <mxCell id="dKHWZD-iiqJGqfNtoK_C-18" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=classic;endFill=1;" value="">
+          <mxGeometry relative="1" x="0.0133" as="geometry">
             <Array as="points">
-              <mxPoint x="-440" y="-49.57" />
+              <mxPoint x="-430" y="-55.06999999999999" />
             </Array>
-            <mxPoint x="-440" y="-54.57" as="targetPoint" />
+            <mxPoint x="-490" y="-55.06999999999999" as="sourcePoint" />
+            <mxPoint x="-340" y="-55.06999999999999" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="mQayUTUvcgCTU3nWjxBk-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;points=[[0,0,1,0,0],[0.25,0,1,0,0],[0.5,0,1,0,0],[0.75,0,1,0,0],[1,0,1,0,0],[0,0.25,1,0,0],[0,0.5,1,0,0],[0,0.75,1,0,0],[1,0.25,1,0,0],[1,0.5,1,0,0],[1,0.75,1,0,0],[0,1,1,0,0],[0.25,1,1,0,0],[0.5,1,1,0,0],[0.75,1,1,0,0],[1,1,1,0,0],[0.461538,0.6,0,0,0]];rotation=-90;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;&lt;i style=&quot;&quot;&gt;Key&lt;b style=&quot;&quot;&gt;&amp;nbsp;K&lt;/b&gt;&lt;/i&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;`(N \times d)`&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="90" width="170.87" x="-380.44" y="-99.57" as="geometry" />
+          <mxGeometry height="100" width="140" x="-360" y="-104.94" as="geometry" />
         </mxCell>
         <mxCell id="mQayUTUvcgCTU3nWjxBk-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;points=[[0,0,1,0,0],[0.25,0,1,0,0],[0.5,0,1,0,0],[0.75,0,1,0,0],[1,0,1,0,0],[0,0.25,1,0,0],[0,0.5,1,0,0],[0,0.75,1,0,0],[1,0.25,1,0,0],[1,0.5,1,0,0],[1,0.75,1,0,0],[0,1,1,0,0],[0.25,1,1,0,0],[0.5,1,1,0,0],[0.75,1,1,0,0],[1,1,1,0,0],[0.461538,0.6,0,0,0]];rotation=-90;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;&lt;i style=&quot;&quot;&gt;Value &lt;b style=&quot;&quot;&gt;V&lt;/b&gt;&lt;/i&gt;&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;`(N \times d)`&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100" width="150" x="-355" y="-400.01" as="geometry" />
+          <mxGeometry height="100" width="140" x="-365.01" y="-400" as="geometry" />
         </mxCell>
         <mxCell id="mQayUTUvcgCTU3nWjxBk-7" edge="1" parent="1" source="mQayUTUvcgCTU3nWjxBk-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endFill=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="mQayUTUvcgCTU3nWjxBk-5" value="">
           <mxGeometry height="50" relative="1" width="50" x="-0.5013" as="geometry">
             <Array as="points">
-              <mxPoint x="-575" y="-50" />
-              <mxPoint x="-440" y="-50" />
+              <mxPoint x="-440" y="-55" />
               <mxPoint x="-440" y="-350" />
             </Array>
             <mxPoint x="-595" y="-33.610000000000014" as="sourcePoint" />
@@ -54,12 +54,16 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="mQayUTUvcgCTU3nWjxBk-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#ffe6cc;strokeColor=#d79b00;rotation=-90;" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;Dynamic Clustering&lt;/font&gt;&lt;div&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 32px;&quot;&gt;&lt;b style=&quot;&quot;&gt;&lt;i&gt;C&amp;nbsp;&lt;/i&gt;&lt;/b&gt;(`N \rightarrow K_c`)&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="130" width="220" x="-195" y="205" as="geometry" />
+          <mxGeometry height="130" width="220" x="-205.01" y="155" as="geometry" />
         </mxCell>
-        <mxCell id="mQayUTUvcgCTU3nWjxBk-23" edge="1" parent="1" source="mQayUTUvcgCTU3nWjxBk-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="mQayUTUvcgCTU3nWjxBk-25" value="">
+        <mxCell id="mQayUTUvcgCTU3nWjxBk-23" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="-120" y="-140.5" as="sourcePoint" />
-            <mxPoint x="90" y="-140.5" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="-160.01" y="-54.97" />
+              <mxPoint x="-70.01" y="-54.97" />
+            </Array>
+            <mxPoint x="-240.01" y="-54.91000000000028" as="sourcePoint" />
+            <mxPoint x="209.99" y="-54.96999999999977" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="mQayUTUvcgCTU3nWjxBk-30" edge="1" parent="1" source="mQayUTUvcgCTU3nWjxBk-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="mQayUTUvcgCTU3nWjxBk-29" value="">
@@ -142,11 +146,11 @@
           <mxGeometry height="159.46" width="276.81" x="1590" y="-134.73000000000002" as="geometry" />
         </mxCell>
         <mxCell id="e2-YEnByl03bkIg_c8pC-5" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;edgeStyle=orthogonalEdgeStyle;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endFill=1;" target="mQayUTUvcgCTU3nWjxBk-3" value="">
-          <mxGeometry height="50" relative="1" width="50" x="0.7527" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="0.7579" as="geometry">
             <Array as="points">
               <mxPoint x="-440" y="220" />
             </Array>
-            <mxPoint x="-440" y="-50" as="sourcePoint" />
+            <mxPoint x="-440" y="-60" as="sourcePoint" />
             <mxPoint x="-319.99999999999955" y="305.09000000000015" as="targetPoint" />
           </mxGeometry>
         </mxCell>
@@ -154,12 +158,15 @@
           <mxGeometry height="120" width="300" x="910" y="-115" as="geometry" />
         </mxCell>
         <mxCell id="dKHWZD-iiqJGqfNtoK_C-16" edge="1" parent="1" source="mQayUTUvcgCTU3nWjxBk-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" value="">
-          <mxGeometry relative="1" x="-0.39" as="geometry">
-            <mxPoint x="115" y="-55" as="targetPoint" />
+          <mxGeometry relative="1" x="-0.3548" as="geometry">
+            <Array as="points">
+              <mxPoint x="105" y="-55" />
+            </Array>
+            <mxPoint x="105" y="-55" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="mQayUTUvcgCTU3nWjxBk-21" parent="1" style="rounded=1;whiteSpace=wrap;html=1;glass=0;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;rotation=-90;" value="&lt;div&gt;&lt;span style=&quot;font-family: &amp;quot;Times New Roman&amp;quot;;&quot;&gt;&lt;font style=&quot;font-size: 32px;&quot;&gt;Clustered Query&lt;br&gt;&lt;b style=&quot;&quot;&gt;&lt;i&gt;Q&lt;sub&gt;c&lt;/sub&gt;&lt;/i&gt;&lt;/b&gt;`(K_c \times d)`&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="130" width="240" x="-5" y="205" as="geometry" />
+          <mxGeometry height="130" width="240" x="-15.01" y="155" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
